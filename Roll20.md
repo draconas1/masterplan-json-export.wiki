@@ -1,4 +1,3 @@
-# Usage Instructions for Roll 20
 # Exporting
 The exporter has 3 modes: 
 1. Export entire project, 
