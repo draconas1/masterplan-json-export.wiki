@@ -15,3 +15,10 @@ Instructions for use with [[Roll20]]
 
 ## For use with Foundry
 Instructions for use with [[Foundry]]
+
+# Did it go horribly wrong?
+When raising an issue I need:
+
+1. The creature you are exporting that caused it to fail
+1. The output you got in the masterplan output dialog (especially if its a stack trace)
+1. What you were expecting the imported creature to look like / what's wrong 
