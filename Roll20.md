@@ -122,4 +122,4 @@ So I have this set up for my game, by assigning temp HP to the blue bar and HP t
 
 
 # Your script assistant
-![Fluffiest Badger and his Book](fluffiest-badger-badger-book.jpg?raw=true "Fluffiest Badger and his Book")
+![Fluffiest Badger and his Book](https://github.com/draconas1/masterplan-json-export/blob/main/fluffiest-badger-badger-book.jpg)
