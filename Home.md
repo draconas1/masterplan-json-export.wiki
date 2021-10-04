@@ -13,5 +13,5 @@ Creature Exporter will now show up under Tools -> Addins when you next start mas
 ## For use with Roll 20
 Instructions for use with [[Roll20]]
 
-## for use with Foundry
+## For use with Foundry
 Instructions for use with [[Foundry]]
