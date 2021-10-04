@@ -1,18 +1,13 @@
-# Creature Exporter for MasterPlan
-
-An AddIn for Masterplan for those still using it to DM D&D 4th Edition that will export all the creatures in an encounter into json format to allow them to be easily imported into Roll20
-
-# Installation
-
-1. Goto the latest release: https://github.com/draconas1/masterplan-json-export/releases/
-2. Download the zip file
-3. Unzip to Masterplan\Addins
-
-Creature Exporter will now show up under Tools -> Addins when you next start masterplan.
-
-# Usage Instructions
+# Usage Instructions for Roll 20
 # Exporting
-The exporter has 3 modes: Export entire project, export selected plot point encounter and export the selected plot point and all its subplots.  All will cause a popup window to appear with 2 text windows, one of which contains a huge block of json and the other is an note display about problems.
+The exporter has 3 modes: 
+1. Export entire project, 
+1. Export selected plot point encounter 
+1. Export the selected plot point and all its subplots.  
+
+Check that their names end with "for roll20" if not, select the option to flip between foundry and roll20
+
+All will cause a popup window to appear with 2 text windows, one of which contains a huge block of json and the other is an note display about problems.
 
 The problem display indicates things that the parser was unable to resolve so you can tweak the json manually.  The most common of these is due to an issue how masterplan derives the damage block of a power - searching for the word "damage" and so putting a bunch of text in the damage section of a non damaging power than nevertheless mentions the word "damage" in its description.  Read the message and if it looks like the sort of power where you are not expecting damage then everything will be fine.
 
