@@ -10,6 +10,9 @@ An AddIn for Masterplan for those still using it to DM D&D 4th Edition that will
 
 Creature Exporter will now show up under Tools -> Addins when you next start masterplan.
 
+# Masterplan V12
+There is currently a bug in Masterplan V12, if you are using V12 you need to put the addon in the root Masterplan directory, not Masterplan\Addins
+
 ## For use with Roll 20
 Instructions for use with [[Roll20]]
 
