@@ -37,11 +37,22 @@ Most of the scripts do nothing unless poked, however Token-Ops includes an token
 ## Use
 
 ### Importing
-With the scripts installed, you need to create a handout called exactly: **Book About Badgers**  In the GM notes of this handout, select "code" as the style and paste the json from the exporter.  It is important that you not put any other styling on, the importer will cope with no styles and "code" style, but will be unable to read the file if there are others.  For large proejcts I find there is a lag here while roll20 tries to sort out what you have pasted, this lag is less when using the "code" style, however if your project is massive you may have to export-import individual encounters.
+With the scripts installed, you need to create a handout called exactly: **Book About Badgers**  In the GM notes of this handout, select "code" as the style and paste the json from the exporter.  It is important that you not put any other styling on, the importer will cope with no styles and "code" style, but will be unable to read the file if there are others.  For large projects I find there is a lag here while roll20 tries to sort out what you have pasted, this lag is less when using the "code" style, however if your project is massive you may have to export-import individual encounters.
 
 The importer can then be run using **!import-masterplan** You will get some output in the chat about what is happening.
 
-The importer will run and generate new creatures for you, it will not generate a creature if one exists with an identical name.
+The importer will run and generate new creatures for you, it will not generate a creature if one exists with an identical name unless you specify "update" as a parameter, in which case it will override an existing creature with its data (will save bios and picture and linked token data).
+
+#### Problems reading the json
+Roll20 loves to slap extra HTML formatting all over your JSON.  Here is the most reliable way I have personally found to get it to import:
+1. Select-All in the GM notes and click the "clear formatting" button.
+2. Delete everything in the GM notes section, everything.  
+2. Write 1 word, Badger is a good word.  
+3. Double click to select that word and Set the style to code.  
+4. Save and close.
+5. Reopen.  Double click to select your word.  Paste your JSON. 
+ 
+This should in theory paste your json into the code block, where there is no additional formatting code.  
 
 #### Populated Fields:
 * Defences
