@@ -6,12 +6,12 @@ An AddIn for Masterplan for those still using it to DM D&D 4th Edition that will
 
 1. Goto the latest release: https://github.com/draconas1/masterplan-json-export/releases/
 2. Download the zip file
-3. Unzip to Masterplan\Addins (you only need to unzip the loose files here, no additional directory)
+3. Unzip to Masterplan\Addins **(you only need to unzip the loose files here, no additional directory)**
 
 Creature Exporter will now show up under Tools -> Addins when you next start masterplan.
 
 # Masterplan V12
-There is currently a bug in Masterplan V12, if you are using V12 you need to also unzip the loose files into the main Masterplan root directory as well as Masterplan\Addins
+There is currently a bug in Masterplan V12, if you are using V12 you need to also unzip the **loose files** into the main Masterplan root directory as well as Masterplan\Addins
 
 ## AddIn doesn't appear in the Menu?
 See the Fix at the bottom of this page
@@ -31,7 +31,7 @@ When raising an issue I need:
 
 
 ## Fixing the addin not appearing in the menu:
-Firstly, if you are using Masterplan V12, make sure the loose files are in both the root and the AddIns directory.  
+Firstly, if you are using Masterplan V12, make sure the **loose files** are in both the root and the AddIns directory.  
 
 Secondly go looking in `Masterplan/Log directory` and have a look at the logs
 
