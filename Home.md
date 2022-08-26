@@ -5,7 +5,7 @@ An AddIn for Masterplan for those still using it to DM D&D 4th Edition that will
 # Installation
 
 1. Goto the latest release: https://github.com/draconas1/masterplan-json-export/releases/
-2. Download the zip file
+2. Download the binary zip file that should be called something like `masterplan-json-export.vX.Y.Z.zip` **(NOT ones marked `Source Code`)**
 3. Unzip to Masterplan\Addins **(you only need to unzip the loose files here, no additional directory)**
 
 Creature Exporter will now show up under Tools -> Addins when you next start masterplan.
