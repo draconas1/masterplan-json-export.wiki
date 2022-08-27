@@ -1,3 +1,6 @@
+# Support Note
+I no longer use Roll 20, therefore support for these is minimal.
+
 # Exporting
 The exporter has 3 modes: 
 1. Export entire project, 
@@ -29,6 +32,8 @@ I am including my roll20 scripts for importing the creatures into Roll20.  For t
 There are 4 separate scripts at the time of writing: Common, Import, Token-Ops and Character-Ops.  The first 2 are required for importing, Token-Ops for assigning tokens, Character-Ops gives some useful abilities for working with the character sheet.  Token-Ops only requires Masterplan-Common, Character-Ops requires Token-Ops to work.
 
 Install them all into roll20.  you can find them here: https://github.com/draconas1/masterplan-json-export/tree/main/CreatureExport/Roll20Api
+
+The best way to install them is to open the raw file - when you open the .js file there is a `raw` button in the top right.  Copying directly out of git pulls formatting which breaks the script.  
 
 **Note**
 
